@@ -70,7 +70,7 @@ export const peopleData: PersonProfile[] = [
 		name: 'Qi Luo',
 		role: 'PhD Student',
 		website: 'https://rocky-lq.github.io/',
-		image: 'https://rocky-lq.github.io/images/qiluo.jpg',
+		image: 'https://rocky-lq.github.io/images/photo.jpg',
 		email: 'qluo615@connect.hkust-gz.edu.cn',
 		github: 'rocky-lq',
 		googleScholar: 'Sd4sKEgAAAAJ',

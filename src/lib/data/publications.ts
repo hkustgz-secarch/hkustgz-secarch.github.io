@@ -18,6 +18,22 @@ export interface Publication {
 
 export const publicationData: Publication[] = [
     {
+        authors: ['Qi Luo', 'Kunlin Li', 'Ziwen Wang', 'Dongsheng Wang', 'Yun Chen'],
+        title: 'JouleShare: Request-Level Energy Attribution for Batched LLM Serving',
+        venue: 'The AAAI Conference on Artificial Intelligence (AAAI)',
+        year: '2027',
+        paperUrl: 'https://arxiv.org/abs/2608.00026',
+        tags: [ResearchTag.Architecture],
+    },
+    {
+        authors: ['Qi Luo', 'Kunlin Li', 'Ziwen Wang', 'Dongsheng Wang', 'Yun Chen'],
+        title: 'TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference',
+        venue: 'The AAAI Conference on Artificial Intelligence (AAAI)',
+        year: '2027',
+        paperUrl: 'https://arxiv.org/abs/2611.34954',
+        tags: [ResearchTag.Architecture],
+    },
+    {
         authors: ['Hongpei Zheng', 'Ben Chen', 'Hanyin Liu', 'Kaiyuan Rong', 'Yun Chen', 'Dongsheng Wang'],
         title: 'SMExplode: Cross-Core and Cache-Agnostic Side-Channel Attack on Apple Silicon via SME Engine',
         venue: 'IEEE/ACM International Symposium on Microarchitecture (MICRO)',
@@ -43,6 +59,7 @@ export const publicationData: Publication[] = [
         title: 'PHANTOM: Phase-Aware Power Management for Energy-Efficient LLM Training',
         venue: 'The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)',
         year: '2026',
+        paperUrl: 'https://rocky-lq.github.io/files/sc26_phantom.pdf',
         tags: [ResearchTag.Architecture],
     },
     {
